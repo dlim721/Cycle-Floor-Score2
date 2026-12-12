@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-12-12T01:08:00Z",
+  "updated_utc": "2026-12-12T23:40:12Z",
   "errors": [],
-  "price_usd": 47332.4,
-  "sma_200w": 68971.04,
-  "pct_above_200w": -31.4,
+  "price_usd": 47566.0,
+  "sma_200w": 68972.21,
+  "pct_above_200w": -31.0,
   "mvrv": 0.8252,
   "nupl": -0.2118,
   "mvrv_zscore": -0.2931,
   "puell": 0.5625,
-  "reserve_risk": 0.000346,
-  "fng": 5,
+  "reserve_risk": 0.000345,
+  "fng": 7,
   "funding_value": 51127.6,
   "funding_label": "elevated"
 }
